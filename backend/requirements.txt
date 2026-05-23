@@ -1,0 +1,15 @@
+fastapi[standard]
+sqlalchemy
+pydantic
+python-multipart
+uvicorn
+passlib[bcrypt]
+python-jose[cryptography]
+librosa
+soundfile
+audioread
+numpy
+scikit-learn
+joblib
+SpeechRecognition
+pydub
